@@ -1,0 +1,13 @@
+!
+! Title: Trovadixion Black's List
+! Description: Unified hosts file (adware + malware).
+! Version: 1.0
+! Homepage: https://github.com/jlaua/adGuardBlockedList
+! Last modified: 23/03/2026
+!
+!
+
+0.0.0.0 www.xvideos.com
+0.0.0.0 www.pornhub.com
+
+
